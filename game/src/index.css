@@ -1,0 +1,82 @@
+@import 'tailwindcss';
+
+/* Self-hosted fonts — no Google Fonts request, no GDPR / preconnect tax. */
+@import '@fontsource/bebas-neue/400.css';
+@import '@fontsource/ibm-plex-mono/400.css';
+@import '@fontsource/ibm-plex-mono/500.css';
+@import '@fontsource/ibm-plex-mono/700.css';
+@import '@fontsource/caveat/400.css';
+@import '@fontsource/caveat/700.css';
+
+@theme {
+  --color-noir-bg: #0b1418;
+  --color-noir-fog: #2a3640;
+  --color-noir-amber: #d9a86c;
+  --color-noir-teal: #5e8a90;
+  --color-noir-blood: #b8413a;
+  --color-noir-paper: #f1e7d3;
+  --color-noir-ink: #1a2226;
+  --color-noir-shadow: #060a0c;
+
+  --font-display: 'Bebas Neue', 'Oswald', system-ui, sans-serif;
+  --font-body: 'IBM Plex Mono', ui-monospace, monospace;
+  --font-handwriting: 'Caveat', cursive;
+}
+
+:root {
+  color-scheme: dark;
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: var(--color-noir-bg);
+  color: var(--color-noir-paper);
+  overflow: hidden;
+  overscroll-behavior: none;
+  touch-action: manipulation;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+button:focus-visible,
+[role='button']:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--color-noir-amber);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Colorblind toggle: dashed strings */
+.cb-mode .corkboard-string {
+  stroke-dasharray: 6 4;
+  stroke-width: 4;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--color-noir-fog); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-noir-teal); }
+
+/* Reduced-text accessibility helper */
+.text-scale-110 { font-size: 110%; }
+.text-scale-125 { font-size: 125%; }
+.text-scale-150 { font-size: 150%; }

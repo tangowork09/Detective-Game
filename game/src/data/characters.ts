@@ -1,0 +1,68 @@
+import type { Character, CharacterId } from '@/core/types';
+
+export const CHARACTERS: Record<CharacterId, Character> = {
+  adrian: {
+    id: 'adrian',
+    name: 'Adrian Vale',
+    role: 'Ex-NYPD detective. Player.',
+    portrait: 'portraits/adrian.svg',
+    bio: 'Lost his badge after a case went wrong. Smokes. Photographic memory for faces, terrible with feelings.',
+    initialSuspicion: 0,
+  },
+  clara: {
+    id: 'clara',
+    name: 'Clara Vale',
+    role: 'Investigative journalist. Missing.',
+    portrait: 'portraits/clara.svg',
+    bio: 'Adrian’s sister. Smart, reckless, the heart of the case.',
+    initialSuspicion: 0,
+  },
+  mayor: {
+    id: 'mayor',
+    name: 'Mayor Edmund Holloway',
+    role: 'Mayor of Hollow Bay.',
+    portrait: 'portraits/mayor.svg',
+    bio: 'Charming. Third-generation Society. Apparent antagonist.',
+    initialSuspicion: 40,
+  },
+  pike: {
+    id: 'pike',
+    name: 'Eleanor Pike',
+    role: 'Lighthouse keeper.',
+    portrait: 'portraits/pike.svg',
+    bio: 'Sweet old woman. Has tended the lamp for 40 years.',
+    initialSuspicion: 5,
+  },
+  reed: {
+    id: 'reed',
+    name: 'Det. Marcus Reed',
+    role: 'Local cop. Adrian’s old friend.',
+    portrait: 'portraits/reed.svg',
+    bio: 'Knows the town is rotten but is sitting on it. Ally with caveats.',
+    initialSuspicion: 15,
+  },
+  fox: {
+    id: 'fox',
+    name: 'Felix “Fox”',
+    role: 'Newsboy, ~12.',
+    portrait: 'portraits/fox.svg',
+    bio: 'Sells papers, sees everything, accepts payment in candy.',
+    initialSuspicion: 0,
+  },
+  vivian: {
+    id: 'vivian',
+    name: 'Vivian Kade',
+    role: 'Bartender, the Lighthouse Inn.',
+    portrait: 'portraits/vivian.svg',
+    bio: 'Clara’s friend. Holds the first physical clue.',
+    initialSuspicion: 10,
+  },
+  curator: {
+    id: 'curator',
+    name: 'The Curator',
+    role: 'Masked figure of the Society.',
+    portrait: 'portraits/curator.svg',
+    bio: 'Appears in dreams. Identity is the ritual itself.',
+    initialSuspicion: 60,
+  },
+};

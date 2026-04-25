@@ -1,0 +1,14 @@
+.DS_Store
+.claude/
+*.log
+
+# Build artifacts inside game/
+game/node_modules/
+game/dist/
+game/dist-ssr/
+game/coverage/
+game/playwright-report/
+game/test-results/
+game/.vite/
+game/.env
+game/.env.local
